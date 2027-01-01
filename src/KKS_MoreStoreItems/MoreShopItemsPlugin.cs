@@ -32,6 +32,11 @@ namespace MoreShopItems
 #endif
         }
 
+        private void Update()
+        {
+            EroDetectorFeat.OnUpdate();
+        }
+
         /// <summary>
         /// Find all classes implementing IFeature and try to run their apply methods. If any fail to load, attempt to clean up after them.
         /// </summary>
